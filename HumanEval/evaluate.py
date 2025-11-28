@@ -219,7 +219,7 @@ def main():
     parser.add_argument("--SEED", type=int, default=1234)
     parser.add_argument("--Dataset_repo", type=str, default="openai/openai_humaneval")
     parser.add_argument("--is_data_huggingface", type=bool, default=True)
-    parser.add_argument("--Model_Name", type=str, default="Qwen/Qwen2.5-0.5B-Instruct")
+    parser.add_argument("--Model_Name", type=str, default="Qwen/Qwen3-4B-Base")
     parser.add_argument("--Evaluation_Mode", type=str, default="TTC", choices=["Base", "TTC"])
     parser.add_argument("--TTC_Mode", type=str, default="Majority_Voting", choices=["Majority_Voting", "Entropy"])
     parser.add_argument("--n_completions", type=int, default=1)

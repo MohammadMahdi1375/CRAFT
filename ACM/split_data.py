@@ -198,7 +198,7 @@ def main():
     parser.add_argument("--vllm_TP_size", type=int, default=1)
     parser.add_argument("--splitting_metric", type=str, default="Majority_Voting", choices=["Majority_Voting", "Entropy"])
     parser.add_argument("--splitting_threshold", type=float, default=0.2, help="SFT is applied for score > splitting_threshold and RL for rest")
-    parser.add_argument("--Mode", default="Generation", choices=["Generation", "Splitting"])
+    parser.add_argument("--Mode", default="Splitting", choices=["Generation", "Splitting"])
     args = parser.parse_args()
 
     if args.Mode == "Generation":

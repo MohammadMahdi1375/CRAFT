@@ -44,7 +44,7 @@ def main():
     parser.add_argument("--SEED", type=int, default=1234)
     parser.add_argument("--Dataset", type=str, default="./ACM/Data/Majority_Voting_sft_data.json")
     parser.add_argument("--Data_output_dir", type=str, default="./ACM/Data/")
-    parser.add_argument("--Model_Name", type=str, default="meta-llama/Llama-3.2-3B-Instruct", help="Pretrained Model Repository Name")
+    parser.add_argument("--Model_Name", type=str, default="Qwen/Qwen3-4B-Base", help="Pretrained Model Repository Name")
     parser.add_argument("--Use_Lora", type=bool, default=True)
     parser.add_argument("--Lora_r", type=int, default=32)
     parser.add_argument("--Lora_alpha", type=int, default=64)
@@ -58,8 +58,8 @@ def main():
     parser.add_argument("--EPOCHs", type=int, default=10)
     parser.add_argument("--BATCH_SIZE", type=int, default=2)
     parser.add_argument("--LOG_STEPS", type=int, default=1)
-    parser.add_argument("--OUTPUT_DIR", type=str, default="./ACM/saved_models/llama3_sft_10_1024_1e-5")
-    parser.add_argument("--MERGED_DIR", type=str, default="./ACM/saved_models/llama3_sft_merged_10_1024_1e-5")
+    parser.add_argument("--OUTPUT_DIR", type=str, default="./ACM/saved_models/qwen4_sft_10_1024_1e-5")
+    parser.add_argument("--MERGED_DIR", type=str, default="./ACM/saved_models/qwen4_sft_merged_10_1024_1e-5")
 
     global args
     args = parser.parse_args()

@@ -433,10 +433,10 @@ def main():
     parser.add_argument("--SEED", type=int, default=1234)
     parser.add_argument("--Dataset", type=str, default="./ACM/Data/Majority_Voting_rl_data.json")
     parser.add_argument("--Data_output_dir", type=str, default="./ACM/Data/")
-    parser.add_argument("--Model_Name", type=str, default="meta-llama/Llama-3.2-3B-Instruct")
-    parser.add_argument("--Lora_Adaptor", type=str, default="./ACM/saved_models/llama3_sft_10_1024_1e-5")
-    parser.add_argument("--OUTPUT_DIR", type=str, default="./ACM/saved_models/llama3_grpo_20_1024_1e-6_3264")
-    parser.add_argument("--MERGED_DIR", type=str, default="./ACM/saved_models/llama3_grpo_merged_20_1024_1e-6_3264")
+    parser.add_argument("--Model_Name", type=str, default="Qwen/Qwen3-4B-Base")
+    parser.add_argument("--Lora_Adaptor", type=str, default="./ACM/saved_models/qwen4_sft_10_1024_1e-5")
+    parser.add_argument("--OUTPUT_DIR", type=str, default="./ACM/saved_models/qwen4_grpo_20_1024_1e-6_3264")
+    parser.add_argument("--MERGED_DIR", type=str, default="./ACM/saved_models/qwen4_grpo_merged_20_1024_1e-6_3264")
 
     parser.add_argument("--rollout_size", type=int, default=8, help="Number of completions per prompt for voting (R).")
     parser.add_argument("--train_k", type=int, default=8, help="How many of R to actually train on by non-zero advantage (K).")
@@ -592,7 +592,7 @@ def main():
         use_vllm=True,
         vllm_mode="colocate",
         vllm_tensor_parallel_size=1,
-        vllm_gpu_memory_utilization=0.15,
+        vllm_gpu_memory_utilization=0.17,
         # vllm_mode="server",
         # vllm_server_base_url="http://127.0.0.1:8010/v1",
         learning_rate=args.learning_rate,
